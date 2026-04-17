@@ -1,9 +1,9 @@
 # Human-fall-detection
-Overview
+**Overview**
 
 TourFlow is a real-time video surveillance system designed to detect human fall events using advanced computer vision and deep learning techniques. The system integrates pose estimation, segmentation, temporal modeling, and ensemble learning to achieve high accuracy and robustness.
 
-This project is especially useful for:
+**This project is especially useful for:**
 
 🏥 Healthcare monitoring
 👵 Elderly care systems
@@ -11,7 +11,7 @@ This project is especially useful for:
 🚨 Public safety applications
 🎯 Problem Statement
 
-Detecting falls in real-world environments is challenging due to:
+**Detecting falls in real-world environments is challenging due to:**
 
 Similar movements (e.g., sitting vs falling)
 Background noise and occlusions
@@ -26,8 +26,9 @@ This project aims to build a non-intrusive, accurate, and real-time fall detecti
 ✅ Temporal modeling with LSTM & BiLSTM
 ✅ Ensemble learning using XGBoost
 ✅ Probability calibration for reliable predictions
-🏗️ System Architecture
-🔹 Pipeline Overview
+
+**🏗️ System Architecture
+🔹 Pipeline Overview**
 Input Video
 Frame Extraction
 Pose Estimation (AlphaPose)
